@@ -1,0 +1,7 @@
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnYWRzIiwic3ViIjoiYWRtaW4iLCJleHAiOjE3NjIwMjUzMzcsImlhdCI6MTc2MjAyMTczNywidXNlcm5hbWUiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsInNjb3BlIjpbInVzZXIiLCJhZG1pbiJdLCJ0ZW5hbnQiOiJ2QjB5UFBYSENaS0xlQUkyS2xiSjE0ZDM0QmRZWkJIYU1nTXRFci1pcERZPSJ9.mdC36KF79tS30xT3BTkW-VmI1DYPynMXKW-Nx2HkhkY",
+  "expires_in": 3600,
+  "role": "admin",
+  "token_type": "Bearer",
+  "username": "admin"
+}
